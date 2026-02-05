@@ -1,0 +1,158 @@
+body {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  font-family: "Segoe UI", sans-serif;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  width: 420px;
+  padding: 25px;
+  background: #161616;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.8);
+}
+
+.logo {
+  width: 250px;
+  display: block;
+  margin: 20px auto 0px;
+  filter: drop-shadow(0 0 8px rgba(255, 80, 80, 0.6))
+          drop-shadow(0 0 16px rgba(255, 50, 50, 0.4));
+
+  animation: cartelGlow 3s infinite ease-in-out;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.cartel-note {
+  background: #222;
+  padding: 12px;
+  border-left: 4px solid #c0392b;
+  font-size: 13px;
+  margin-bottom: 15px;
+  position: absolute;
+  border-radius: 10px;
+  width: 300px;
+  left: 10px;
+  top: 10px;
+  animation: cartelBounce 2.5s infinite;
+
+}
+
+/* Bounce effect */
+@keyframes cartelBounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  20% {
+    transform: translateY(-4px);
+  }
+
+  40% {
+    transform: translateY(0);
+  }
+
+  60% {
+    transform: translateY(-2px);
+  }
+
+  80% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.cartel-note .riddle {
+  color: #f1c40f;
+  font-style: italic;
+}
+
+.cartel-note .misinfo {
+  color: #aaa;
+}
+
+label {
+  margin-top: 12px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  background: #333;
+  border: none;
+  color: white;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 18px;
+  width: 100%;
+  padding: 10px;
+  background: #c0392b;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e74c3c;
+}
+
+.question-box {
+  background: #1f1f1f;
+  padding: 10px;
+  margin-top: 12px;
+}
+
+.rule {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.error {
+  color: #e74c3c;
+  margin-top: 8px;
+}
+
+.tiny-note {
+  font-size: 11px;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* Main glow animation */
+@keyframes cartelGlow {
+  0% {
+    filter: drop-shadow(0 0 6px rgba(255, 80, 80, 0.4))
+            drop-shadow(0 0 12px rgba(255, 50, 50, 0.3));
+    transform: scale(1);
+    opacity: 0.9;
+  }
+
+  50% {
+    filter: drop-shadow(0 0 14px rgba(255, 120, 120, 0.9))
+            drop-shadow(0 0 30px rgba(255, 70, 70, 0.7))
+            drop-shadow(0 0 45px rgba(255, 0, 0, 0.5));
+    transform: scale(1.03);
+    opacity: 1;
+  }
+
+  100% {
+    filter: drop-shadow(0 0 6px rgba(255, 80, 80, 0.4))
+            drop-shadow(0 0 12px rgba(255, 50, 50, 0.3));
+    transform: scale(1);
+    opacity: 0.9;
+  }
+}

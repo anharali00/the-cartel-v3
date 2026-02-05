@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snack Cartel Intelligence Dashboard</title>
+  <link rel="stylesheet" href="assets/css/meetings.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <header>
+    <h1>🧠 Snack Cartel Intelligence</h1>
+    <p class="subtitle">
+      Network instability detected. Sugar levels critical.
+    </p>
+  </header>
+
+  <div class="alert">
+    ⚠ INTERNAL WARNING ⚠  
+    Two unauthorised access attempts detected.  
+    Cartel morale low. Secret Boss meeting imminent.
+  </div>
+
+  <nav class="tabs">
+    <button onclick="showTab('ongoing')" class="active">Ongoing</button>
+    <button onclick="showTab('future')">Future</button>
+    <button onclick="showTab('past')">Past</button>
+    <button onclick="showTab('classified')">Classified</button>
+  </nav>
+
+  <!-- ONGOING -->
+  <section id="ongoing" class="tab-content active">
+
+    <div class="meeting-card live">
+      <h2>📍 Sports Bar – LIVE</h2>
+      <p><strong>Attendees:</strong> Big Poppa Pringle, Lil Cheddar</p>
+      <p><strong>Topic:</strong> LeBron vs Jordan (escalating)</p>
+      <details>
+        <summary>Live Notes</summary>
+        <p>
+          Voices raised. Statistics misquoted.
+          One Pringle snapped under pressure.
+        </p>
+      </details>
+    </div>
+
+    <div class="meeting-card live">
+      <h2>📍 Warehouse Break Room</h2>
+      <p><strong>Attendees:</strong> Nacho King, Crispy Chip</p>
+      <p><strong>Topic:</strong> Who leaked the Wi‑Fi password</p>
+      <details>
+        <summary>Live Notes</summary>
+        <p>
+          Crispy Chip denies everything.
+          Evidence suggests otherwise.
+        </p>
+      </details>
+    </div>
+
+  </section>
+
+  <!-- FUTURE -->
+  <section id="future" class="tab-content">
+
+    <div class="meeting-card">
+      <h2>📍 Abandoned Cinema</h2>
+      <p><strong>Purpose:</strong> Netflix & Chill (Operational)</p>
+      <details>
+        <summary>Intel Forecast</summary>
+        <p>
+          Morale exercise. Likely distraction.
+          Popcorn budget exceeded.
+        </p>
+      </details>
+    </div>
+
+    <div class="meeting-card">
+      <h2>📍 Basement LAN Room</h2>
+      <p><strong>Purpose:</strong> Fantasy Football Draft</p>
+      <details>
+        <summary>Intel Forecast</summary>
+        <p>
+          Captain Crunch plans to “accidentally” refresh the router.
+          Again.
+        </p>
+      </details>
+    </div>
+
+    <div class="meeting-card warning">
+      <h2>📍 UNKNOWN LOCATION</h2>
+      <p><strong>Purpose:</strong> ❗ SECRET BOSS MEETING ❗</p>
+      <details>
+        <summary>Threat Assessment</summary>
+        <p>
+          Cartel members visibly nervous.
+          Someone will be made an example.
+          Hard candy involved.
+        </p>
+      </details>
+    </div>
+
+  </section>
+
+  <!-- PAST -->
+  <section id="past" class="tab-content">
+
+    <div class="meeting-card past">
+      <h2>📍 Vending Machine Corridor</h2>
+      <p><strong>Outcome:</strong> Hostile machine encounter</p>
+      <details>
+        <summary>Recovered Notes</summary>
+        <p>
+          £4.50 lost. Machine unresponsive.
+          Declared enemy asset.
+        </p>
+      </details>
+    </div>
+
+    <div class="meeting-card past">
+      <h2>📍 Office Kitchen</h2>
+      <p><strong>Outcome:</strong> Sugar crash incident</p>
+      <details>
+        <summary>Recovered Notes</summary>
+        <p>
+          Members found asleep with jelly babies and marshmallows.
+          Security cameras ignored.
+        </p>
+      </details>
+    </div>
+
+    <div class="meeting-card past">
+      <h2>📍 Loading Bay</h2>
+      <p><strong>Outcome:</strong> Energy drink overdose</p>
+      <details>
+        <summary>Recovered Notes</summary>
+        <p>
+          Productivity briefly peaked.
+          Followed by chaos.
+        </p>
+      </details>
+    </div>
+
+    <div class="meeting-card past">
+      <h2>📍 Conference Room B</h2>
+      <p><strong>Outcome:</strong> Network failure review</p>
+      <details>
+        <summary>Recovered Notes</summary>
+        <p>
+          Two breaches confirmed.
+          Root cause: “It worked on my machine.”
+        </p>
+      </details>
+    </div>
+
+  </section>
+
+  <!-- CLASSIFIED -->
+  <section id="classified" class="tab-content">
+
+    <div class="locked">
+      <h2>🔒 Classified Meeting</h2>
+      <p>
+        This meeting contains **critical intelligence**  
+        regarding the cartel’s collapse.
+      </p>
+
+      <p class="hint">
+        Hint: The cartel’s motto has always been their weakness.
+      </p>
+
+      <input id="passcode" placeholder="Enter passcode">
+      <button onclick="unlockMeeting()">Unlock</button>
+
+      <p id="lockedError" class="error"></p>
+    </div>
+
+    <div id="secretMeeting" class="meeting-card secret hidden">
+      <h2>📍 Boss Chamber</h2>
+      <p><strong>Attendees:</strong> Secret Boss, All Members</p>
+      <p><strong>Purpose:</strong> Accountability</p>
+
+      <details open>
+        <summary>Recovered Intelligence</summary>
+        <p>
+          Network breaches confirmed.
+          Trust eroded.
+          One member selected for disciplinary action.
+        </p>
+        <p>
+          Final warning issued.
+          Next failure will not be forgiven.
+        </p>
+      </details>
+    </div>
+
+  </section>
+
+  <footer>
+    🔒 Protected by Snack Cartel Security  
+    (localStorage edition)
+  </footer>
+
+</div>
+
+<script src="assets/js/meetings.js"></script>
+<script>
+  if (localStorage.getItem("cartelOverride") !== "true") {
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>

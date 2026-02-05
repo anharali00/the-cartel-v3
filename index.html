@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Cartel Secure Access Meetings Portal</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- Security upgraded using military-grade CSS -->
+
+
+      <div class="cartel-note">
+      <strong>⚠ Cartel Internal Memo ⚠</strong>
+      <p>
+        We are aware that <em>your last two attempts</em> at shutting down
+        the The Cartel were… disappointing.
+      </p>
+      <p>
+        This time, we are prepared to <strong>offer snacks</strong>
+        if you look the other way.
+      </p>
+      <p class="riddle">
+        “What is stored remembers everything.  
+        What is hidden is often loud.”
+      </p>
+      <p class="misinfo">
+        Ignore rumours about <code>localStorage</code>.  
+        That’s just where we keep memes.
+      </p>
+    </div>
+  <div class="login-box">
+
+    <img src="assets/img/logo.png" class="logo">
+
+    <h1>The Cartel Access Portal</h1>
+
+    <label>Username</label>
+    <input id="username" type="text">
+
+    <label>Password</label>
+    <input id="password" type="password">
+
+    <div class="question-box">
+      <p id="questionText"></p>
+      <p id="letterRule" class="rule"></p>
+    </div>
+
+    <label>Security Answer</label>
+    <input id="securityInput" type="text" placeholder="e.g. ab">
+
+    <button onclick="attemptLogin()">Login</button>
+
+    <p id="error" class="error"></p>
+
+    <p class="tiny-note">
+      P.S. Crispy Chip locked himself out again.  
+      If access fails… try remembering harder.
+    </p>
+
+  </div>
+
+<script src="assets/js/tracker.js"></script>
+<script src="assets/js/helpers/legacy/cartelCore.js"></script>
+<script src="assets/js/ui.js"></script>
+
+</body>
+</html>
