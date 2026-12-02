@@ -1,7 +1,18 @@
 // assets/js/ui.js
-
+// Solihull College and University Centre 2026. AALI
 let selectedQuestion;
 let positions;
+
+const words = [
+    "dorito",
+    "nacho",
+    "pringle",
+    "cartelOverride",
+    "cheddar",
+    "crunch"
+];
+
+const authKey = words[3];
 
 function loadQuestion() {
   const i = Math.floor(Math.random() * cartelAuth.questions.length);
@@ -35,23 +46,60 @@ function attemptLogin() {
   const pass = password.value;
   const input = securityInput.value.toLowerCase();
 
+  console.log(words[3]);
 
+  countingAttempts();
 
-  if (checkLogin(user, pass, input, selectedQuestion.answer, positions)) {
-   
-        if (localStorage.getItem("cartelOverride") === "true") {
+    // Call the check function correctly
+    const valid = checkLogin(
+        user,
+        pass,
+        input,
+        selectedQuestion.answer.toLowerCase(),
+        positions
+    );
+
+    if (valid) {
+
+       console.log("Good lord finally")
+
+          if (localStorage.getItem(words[3]) === "true") {
                 window.location.href = "meeting.html";
                 return;
-        }
-        else {
-      error.innerText = "Access denied. Snacks confiscated.";
-      localStorage.setItem('doSomething', 'withThis');
-    }
-  } 
-  
+              }
 
+    } else {
+
+        console.log("nope")
+
+    }
 }
 
 loadQuestion();
 
-console.log(localStorage.getItem("cartelOverride"))
+const authKeys = [
+    "cheddar42",
+    "nacho77",
+    "dorito99",
+    "crunch88",
+    "lays123",
+    "pringleX",
+    "tortilla7",
+    "cartel999"
+];
+
+const currentKey =
+    authKeys[Math.floor(Math.random() * authKeys.length)];
+
+window.cartelHint = currentKey;
+
+console.log(
+    "%cSecurity Notice",
+    "color:red;font-size:18px"
+);
+
+console.log(
+    "Authentication token generated."
+);
+
+console.log(currentKey)
