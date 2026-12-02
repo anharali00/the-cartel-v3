@@ -46,8 +46,6 @@ function attemptLogin() {
   const pass = password.value;
   const input = securityInput.value.toLowerCase();
 
-  console.log(words[3]);
-
   countingAttempts();
 
     // Call the check function correctly
